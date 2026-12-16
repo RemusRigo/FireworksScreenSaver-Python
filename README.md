@@ -1,5 +1,5 @@
 # Fireworks ScreenSaver
-A fireworks screensaver for Windows
+Fireworks ScreenSaver: A fireworks screensaver for Windows
 
 
 
