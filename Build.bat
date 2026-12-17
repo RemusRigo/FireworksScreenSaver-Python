@@ -24,7 +24,6 @@ echo Building...
    "%SRC%"
 
 ren "%OUT%\FireworksSS.exe" "%OUT%\FireworksSS.scr"
-copy /Y "%~dp0*.md" "%OUT%" >nul 2>nul
-copy /Y "%~dp0*.txt" "%OUT%" >nul 2>nul
+for %%E in (md txt) do copy /Y "%~dp0*.%%E" "%OUT%" >nul 2>nul
 
 timeout /t 7
