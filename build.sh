@@ -35,8 +35,7 @@ echo "Building..."
    --specpath "$WORK" \
    "$SRC"
 
-cp -f "$ROOT"/*.md "$OUT"/ 2>/dev/null || true
-cp -f "$ROOT"/*.txt "$OUT"/ 2>/dev/null || true
+cp -f "$ROOT"/*.{md,txt} "$OUT"/ 2>/dev/null || true
 chmod +x "$OUT/FireworksSS"
 
 echo
